@@ -5,3 +5,5 @@
 * `class="btn btn-{{btnClass}}"` - Adding class from parameter [example](https://codepen.io/rakeshsharma/pen/KpeOda)
 * `[class.hide]="bool_param"` add class `.hide {display: none;}`
  
+### Hide element
+* `[ngShow]="bool_param"` (not tested)
