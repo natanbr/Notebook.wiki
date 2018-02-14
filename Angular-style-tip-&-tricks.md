@@ -6,4 +6,4 @@
 * `[class.hide]="bool_param"` add class `.hide {display: none;}`
  
 ### Hide element
-* `[ngShow]="bool_param"` (not tested)
+* `[hidden]="bool_param"` (not tested)
