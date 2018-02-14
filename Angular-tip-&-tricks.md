@@ -3,4 +3,5 @@
 * `[ngClass]=colorBadgeStyle(item)` - Calling a function to return the css class as a string
   Can be used inside `ngFor` loops where `item is one of items` 
 * `class="btn btn-{{btnClass}}"` - Adding class from parameter [example](https://codepen.io/rakeshsharma/pen/KpeOda)
+* `[class.hide]="bool_param"` add class `.hide {display: none;}`
  
