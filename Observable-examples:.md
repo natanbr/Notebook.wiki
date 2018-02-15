@@ -23,3 +23,12 @@ this.searchField.valueChanges
     this....
   });
 ```
+
+### Timer example
+```
+import { Observable } from 'rxjs/Observable';
+...
+Observable.timer(0, 1000).
+  .switchMap(() => OtherObservable())
+  .subscribe(() => { ... })
+```
