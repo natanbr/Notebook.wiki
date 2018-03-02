@@ -3,7 +3,7 @@
 * Angular official [style guide](https://angular.io/guide/styleguide)
 * ngrx
   * [State Management Patterns and Best Practices](https://www.youtube.com/watch?v=vX2vG0o-rpM&t=1s):cinema:
-* Angular Modules (Avoiding common confusions with modules in Angular)[https://blog.angularindepth.com/avoiding-common-confusions-with-modules-in-angular-ada070e6891f]
+* Angular Modules [Avoiding common confusions with modules in Angular](https://blog.angularindepth.com/avoiding-common-confusions-with-modules-in-angular-ada070e6891f)
 
 ### Observables
 * [Visualization](http://rxmarbles.com/#combineLatest)
