@@ -18,7 +18,7 @@
 * Change the message: `-m <msg>`
 
 ### Rename the last commit
-* git commit --amend -m "message"*
+* `git commit --amend -m "message"`
 	
 Archive:
 * You can delete the branch, but tag it first, so that it's history doesn't disappear. This way, the branch doesn't show up in the branch list, which should hopefully deter people from working on it, but the work won't be permanently erased (even after garbage collection is run). For instance, whenever I have a branch that has become irrelevant, but I'm not prepared to permanently delete it, I tag it as `archive/<branch-name>`.
