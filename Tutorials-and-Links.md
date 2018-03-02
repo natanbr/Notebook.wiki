@@ -1,4 +1,15 @@
 ### Angular
-* 
+* [Code Craft](https://codecraft.tv/courses/angular/components/overview/)
+* Angular official [style guide](https://angular.io/guide/styleguide)
+* ngrx
+  * [State Management Patterns and Best Practices](https://www.youtube.com/watch?v=vX2vG0o-rpM&t=1s):cinema:
+* Angular Modules (Avoiding common confusions with modules in Angular)[https://blog.angularindepth.com/avoiding-common-confusions-with-modules-in-angular-ada070e6891f]
 
 ### Observables
+* [Visualization](http://rxmarbles.com/#combineLatest)
+* [4 different types of Observables](https://medium.com/front-end-hacking/creating-an-observable-with-angular-part-ii-the-4-different-types-3d8fd2835850)
+* [breadcrumbs](https://medium.com/@bo.vandersteene/angular-5-breadcrumb-c225fd9df5cf)
+
+### Styling
+* [CSS-tricks](https://css-tricks.com/snippets/css/)
+* [Bootstrap Layout](http://shoelace.io/)
