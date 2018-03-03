@@ -4,6 +4,7 @@
 * ngrx
   * [State Management Patterns and Best Practices](https://www.youtube.com/watch?v=vX2vG0o-rpM&t=1s):cinema:
 * Angular Modules [Avoiding common confusions with modules in Angular](https://blog.angularindepth.com/avoiding-common-confusions-with-modules-in-angular-ada070e6891f)
+* [optimizing the performance of your angular application](https://netbasal.com/optimizing-the-performance-of-your-angular-application-f222f1c16354)
 
 ### Observables
 * [Visualization](http://rxmarbles.com/#combineLatest)
