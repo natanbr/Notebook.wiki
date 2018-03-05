@@ -3,6 +3,7 @@
 * Angular
   * [Style](https://github.com/natanbr/Notebook/wiki/Angular-style-tip-&-tricks)
   * [Form](https://github.com/natanbr/Notebook/wiki/Forms)
+  * [ngrx store](https://github.com/natanbr/Notebook/wiki/ngrx)
 * Testing
   * [Jest](https://github.com/natanbr/Notebook/wiki/Jest)
   * [Snippets](https://github.com/natanbr/Notebook/wiki/Unit-testing-(Jest))
