@@ -17,7 +17,8 @@
   * [Angular ngrx guide](https://malcoded.com/posts/angular-ngrx-guide)
   * :cinema: [Reactive Angular2 with ngRx - Rob Womald](https://www.youtube.com/watch?v=mhA7zZ23Odw&t=702s) :star2: 
   * :cinema: [Best Practices with NgRx](https://www.youtube.com/watch?v=vX2vG0o-rpM&t=493s)
-  * [Heroes Tutorial With the NGRX](http://bodiddlie.github.io/ng-2-toh-with-ngrx-suite/) :star: 
+  * [Heroes Tutorial With the NGRX](http://bodiddlie.github.io/ng-2-toh-with-ngrx-suite/) :star:
+  * - [ ] [ngrx-effects](https://www.concretepage.com/angular-2/ngrx/ngrx-effects-4-example) - to read
 
 ### Styling
 * [CSS-tricks](https://css-tricks.com/snippets/css/)
