@@ -2,6 +2,7 @@
   * [Observable](https://github.com/natanbr/Notebook/wiki/Observable-examples:)
 * Angular
   * [Style](https://github.com/natanbr/Notebook/wiki/Angular-style-tip-&-tricks)
+  * [Snippets](https://github.com/natanbr/Notebook/wiki/Angular-snippets)
   * [Form](https://github.com/natanbr/Notebook/wiki/Forms)
   * [ngrx store](https://github.com/natanbr/Notebook/wiki/ngrx)
 * Testing
