@@ -1,6 +1,9 @@
-### Create and Push new branch:
-* `git checkout -b HerokuDeployment`
-* `git push --set-upstream origin HerokuDeployment`
+### Create and Push
+* New branch:
+  * `git checkout -b HerokuDeployment`
+  * `git push --set-upstream origin HerokuDeployment`
+* Different branch name
+  * `git push origin <local>:<remote dest>` (local can be HEAD)
 
 ### Delete branches
 * (local) `git branch -d dev_refactor_controllers` (-D is --delete --force)
