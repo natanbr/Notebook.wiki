@@ -10,8 +10,10 @@
 * [Visualization](http://rxmarbles.com/#combineLatest)
 * [4 different types of Observables](https://medium.com/front-end-hacking/creating-an-observable-with-angular-part-ii-the-4-different-types-3d8fd2835850)
 * [breadcrumbs](https://medium.com/@bo.vandersteene/angular-5-breadcrumb-c225fd9df5cf)
+- [ ] [beyond-combinereducers](https://redux.js.org/recipes/structuring-reducers/beyond-combinereducers)
 
 ### ngrx
+* [app example](https://github.com/ngrx/example-app/tree/428a4b4c28956cfc81ed60703116c388b72c079b/src/app)
 * *store*
   * [github @ngrx/store](https://gist.github.com/btroncone/a6e4347326749f938510)
   * [Angular ngrx guide](https://malcoded.com/posts/angular-ngrx-guide)
