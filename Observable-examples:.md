@@ -32,3 +32,9 @@ Observable.timer(0, 1000).
   .switchMap(() => OtherObservable())
   .subscribe(() => { ... })
 ```
+
+### Share options
+* `.publishReplay(1).refCount();`
+* `.share()`
+* [operator share](https://github.com/ReactiveX/rxjs/issues/2937)
+* [operator share](https://github.com/Reactive-Extensions/RxJS/blob/master/doc/api/core/operators/share.md)
