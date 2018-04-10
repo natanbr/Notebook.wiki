@@ -32,7 +32,7 @@ Archive:
 ### rebase
 * `git rebase -i HEAD~3`
 * `git rebase -i <branch>`
-
+* `git pull --rebase` [link](https://stackoverflow.com/questions/2472254/when-should-i-use-git-pull-rebase)
 ### Rename branch
 * `git branch -m <newname>` - rename the current branch
 * `git branch -m <oldname> <newname>` -  a branch while pointed to any branch, do:
