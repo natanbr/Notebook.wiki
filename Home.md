@@ -11,4 +11,5 @@
 * Git
   * [Common](https://github.com/natanbr/Notebook/wiki/Git-commands)
   * [Git-Configurations](https://github.com/natanbr/Notebook/wiki/Git-Configurations)
+  * [Git Tutorials and Tips](https://github.com/natanbr/Notebook/wiki/Git-Tutorials-and-Workflows)
 * [Tutorials-and-Links](https://github.com/natanbr/Notebook/wiki/Tutorials-and-Links)
