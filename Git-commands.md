@@ -37,9 +37,13 @@ Archive:
 * `git branch -m <newname>` - rename the current branch
 * `git branch -m <oldname> <newname>` -  a branch while pointed to any branch, do:
 
-### To push tag:
+### Tags:
+*push*
 * Single: `git push origin <tag_name>`
 * all tags (not recommended): `git push --tags`
+*remove tags* 
+* local: `git tag -d 12345`
+* remote: `git push origin :refs/tags/12345`
 
 ### Remove ignored files from index
 * `git rm -r --cached .env`
