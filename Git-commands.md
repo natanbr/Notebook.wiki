@@ -23,12 +23,6 @@
 ### Rename the last commit
 * `git commit --amend -m "message"`
 	
-Archive:
-* You can delete the branch, but tag it first, so that it's history doesn't disappear. This way, the branch doesn't show up in the branch list, which should hopefully deter people from working on it, but the work won't be permanently erased (even after garbage collection is run). For instance, whenever I have a branch that has become irrelevant, but I'm not prepared to permanently delete it, I tag it as `archive/<branch-name>`.
-* While on master or some other branch:
-* `git tag archive/foo foo`
-* `git branch -d foo`
-
 ### rebase
 * `git rebase -i HEAD~3`
 * `git rebase -i <branch>`
@@ -38,10 +32,10 @@ Archive:
 * `git branch -m <oldname> <newname>` -  a branch while pointed to any branch, do:
 
 ### Tags:
-*push*
+**push**
 * Single: `git push origin <tag_name>`
 * all tags (not recommended): `git push --tags`
-*remove tags* 
+**remove tags**
 * local: `git tag -d 12345`
 * remote: `git push origin :refs/tags/12345`
 
@@ -52,3 +46,10 @@ Archive:
 ### Logs
 * `git reflog` 
 * `git log -i --grep='share'`
+
+
+Archive:
+* You can delete the branch, but tag it first, so that it's history doesn't disappear. This way, the branch doesn't show up in the branch list, which should hopefully deter people from working on it, but the work won't be permanently erased (even after garbage collection is run). For instance, whenever I have a branch that has become irrelevant, but I'm not prepared to permanently delete it, I tag it as `archive/<branch-name>`.
+* While on master or some other branch:
+* `git tag archive/foo foo`
+* `git branch -d foo`
