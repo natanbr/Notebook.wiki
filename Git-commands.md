@@ -35,6 +35,7 @@
 **push**
 * Single: `git push origin <tag_name>`
 * all tags (not recommended): `git push --tags`
+
 **remove tags**
 * local: `git tag -d 12345`
 * remote: `git push origin :refs/tags/12345`
