@@ -34,7 +34,7 @@
 </ng-template>
 ```
 ## Option 2: single observable, error inside the main observable
-```
+```html
 <ng-container *ngIf="list$ | async as list; else loading">
     <!-- Error   -->
     <div *ngIf="list.error; else noErrors">
@@ -68,7 +68,7 @@
 </ng-template>
 ```
 ## Option 3: Page with 2 observables: (1) main list, (2) error observables merged to single observable
-```
+```html
 <ng-container *ngIf="{ list: list$ | async, error: error$ | async } as loaded; else loading">
     <!-- Error   -->
     <div *ngIf="loaded.error; else noErrors">
