@@ -1,5 +1,5 @@
 ## Option 1: Page with 2 observables: (1) main list, (2) error observables
-```
+```html
 <ng-container *ngIf="list$ | async as list; else notLoaded">
     <!-- Empty List -->
     <div
