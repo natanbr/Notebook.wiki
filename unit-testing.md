@@ -56,4 +56,18 @@ beforeEach(() => {
   httpClientSpy = jasmine.createSpyObj('HttpClient', ['get']);
   heroService = new HeroService(<any> httpClientSpy);
 ```
+**for returning async data as sync function:**
+```
+it('should return expected heroes (HttpClient called once)', () => {
+  const expectedHeroes: Hero[] =
+    [{ id: 1, name: 'A' }, { id: 2, name: 'B' }];
+ 
+  httpClientSpy.get.and.returnValue(asyncData(expectedHeroes));
+ 
+  heroService.getHeroes().subscribe(
+    heroes => expect(heroes).toEqual(expectedHeroes, 'expected heroes')
+  );
+  expect(httpClientSpy.get.calls.count()).toBe(1, 'one call');
+});
+```
 
