@@ -96,4 +96,4 @@ it('raises the selected event when clicked', () => {
    comp.selected.subscribe(selectedHero => expect(selectedHero).toBe(hero));
 ```
 ## [Component DOM testing](https://angular.io/guide/testing#component-dom-testing)
-> The tests in this guide are designed to run in a browser so a **nativeElement** value will always be an HTMLElement
+> The tests in this guide are designed to run in a browser so a **nativeElement** value will always be an `HTMLElement`
