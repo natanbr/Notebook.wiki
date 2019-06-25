@@ -71,3 +71,29 @@ it('should return expected heroes (HttpClient called once)', () => {
 });
 ```
 
+# Component Test
+without testing the Dom
+```
+const comp = new LightswitchComponent();
+comp.click()
+```
+
+### @Inputs()
+```
+component.input = { ... }
+```
+> ⭐️ ...remembering to call the lifecycle hook methods as Angular does when running the app.
+```
+it('should welcome logged in user after Angular calls ngOnInit', () => {
+  comp.ngOnInit();
+  expect(comp.welcome).toContain(userService.user.name);
+});
+```
+
+###  @Outputs()
+```
+it('raises the selected event when clicked', () => {
+   comp.selected.subscribe(selectedHero => expect(selectedHero).toBe(hero));
+```
+## [Component DOM testing](https://angular.io/guide/testing#component-dom-testing)
+> The tests in this guide are designed to run in a browser so a **nativeElement** value will always be an HTMLElement
