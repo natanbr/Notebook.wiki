@@ -9,6 +9,7 @@ describe('ValueService', () => {
   beforeEach(() => { service = new ValueService(); });
 ```
 ### Using spy service
+> Prefer spies as they are usually the easiest way to mock services
 ```
 it('#getValue should return stubbed value from a spy', () => {
     // create `getValue` spy on an object representing the ValueService
@@ -23,4 +24,36 @@ it('#getValue should return stubbed value from a spy', () => {
 ```
 
 ## Angular TestBed
+```
+let masterService: MasterService;
+let valueServiceSpy: jasmine.SpyObj<ValueService>;
+
+beforeEach(() => {
+  const spy = jasmine.createSpyObj('ValueService', ['getValue']);
+
+  TestBed.configureTestingModule({
+    // Provide both the service-to-test and its (spy) dependency
+    providers: [
+      MasterService,
+      { provide: ValueService, useValue: spy }
+    ]
+  });
+  // Inject both the service-to-test and its (spy) dependency
+  masterService = TestBed.get(MasterService);
+  valueServiceSpy = TestBed.get(ValueService);
+});
+```
+### Testing (services) without beforeEach()
+[Testing without before each](https://angular.io/guide/testing#testing-without-beforeeach)
+
+### Testing HTTP services
+[docs](https://angular.io/guide/testing#testing-http-services)
+```
+let httpClientSpy: { get: jasmine.Spy };
+let heroService: HeroService;
+ 
+beforeEach(() => {
+  httpClientSpy = jasmine.createSpyObj('HttpClient', ['get']);
+  heroService = new HeroService(<any> httpClientSpy);
+```
 
