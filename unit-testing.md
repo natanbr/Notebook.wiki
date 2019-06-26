@@ -125,7 +125,7 @@ TestBed.configureTestingModule({
 ```
 > ComponentFixtureAutoDetect service responds to asynchronous activities such as promise resolution, timers, and DOM events
 
-### (HTMLInutElement (input) value dispatchEvent())[https://angular.io/guide/testing#change-an-input-value-with-dispatchevent]
+### [HTMLInutElement (input) value dispatchEvent()](https://angular.io/guide/testing#change-an-input-value-with-dispatchevent)
 ```
 it('should convert hero name to Title Case', () => {
   // get the name's input and display elements from the DOM
@@ -198,7 +198,7 @@ it('....', fakeAsync(() => {
   expect(errorMessage()).toMatch(/test failure/, 'should display error');
   expect(quoteEl.textContent).toBe('...', 'should show placeholder');
 }));
-
+```
 ### **Async** observables
 **asyncData** and **asyncError** are [Async observable helpers](https://angular.io/guide/testing#async-observable-helpers)
 ```
