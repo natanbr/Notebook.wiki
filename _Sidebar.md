@@ -7,7 +7,8 @@
   * [Form](https://github.com/natanbr/Notebook/wiki/Forms)
   * [ngrx store](https://github.com/natanbr/Notebook/wiki/ngrx)
 * Testing
-  * [Jest](https://github.com/natanbr/Notebook/wiki/Jest)
+  * [Angular Unit-Testing](https://github.com/natanbr/Notebook/wiki/unit-testing)  
+* [Jest](https://github.com/natanbr/Notebook/wiki/Jest)
   * [Snippets](https://github.com/natanbr/Notebook/wiki/Unit-testing-(Jest))
 * Git
   * [Common](https://github.com/natanbr/Notebook/wiki/Git-commands)
