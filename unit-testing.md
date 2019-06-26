@@ -57,6 +57,8 @@ beforeEach(() => {
   heroService = new HeroService(<any> httpClientSpy);
 ```
 **for returning async data as sync function:**
+[asyncData](https://angular.io/guide/testing#async-observables) - Simulate delayed observable values with the `asyncData()` helper (a utility function that you'll have to [write yourself](a utility function that you'll have to write yourself))
+
 ```
 it('should return expected heroes (HttpClient called once)', () => {
   const expectedHeroes: Hero[] =
@@ -97,3 +99,123 @@ it('raises the selected event when clicked', () => {
 ```
 ## [Component DOM testing](https://angular.io/guide/testing#component-dom-testing)
 > The tests in this guide are designed to run in a browser so a **nativeElement** value will always be an `HTMLElement`
+### querySelector:
+```
+const bannerElement: HTMLElement = fixture.nativeElement;
+const p = bannerElement.querySelector('p');
+expect(p.textContent).toEqual('banner works!');
+```
+### By.css():
+```
+const bannerDe: DebugElement = fixture.debugElement;
+const paragraphDe = bannerDe.query(By.css('p'));
+const p: HTMLElement = paragraphDe.nativeElement;
+expect(p.textContent).toEqual('banner works!');
+```
+## change detection
+`fixture.detectChanges();`
+automatic:
+```
+TestBed.configureTestingModule({
+  declarations: [ BannerComponent ],
+  providers: [
+    { provide: ComponentFixtureAutoDetect, useValue: true }
+  ]
+});
+```
+> ComponentFixtureAutoDetect service responds to asynchronous activities such as promise resolution, timers, and DOM events
+
+### (HTMLInutElement (input) value dispatchEvent())[https://angular.io/guide/testing#change-an-input-value-with-dispatchevent]
+```
+it('should convert hero name to Title Case', () => {
+  // get the name's input and display elements from the DOM
+  const hostElement = fixture.nativeElement;
+  const nameInput: HTMLInputElement = hostElement.querySelector('input');
+  const nameDisplay: HTMLElement = hostElement.querySelector('span');
+ 
+  // simulate user entering a new name into the input box
+  nameInput.value = 'quick BROWN  fOx';
+ 
+  // dispatch a DOM event so that Angular learns of input value change.
+  nameInput.dispatchEvent(newEvent('input'));
+ 
+  // Tell Angular to update the display binding through the title pipe
+  fixture.detectChanges();
+ 
+  expect(nameDisplay.textContent).toBe('Quick Brown  Fox');
+});
+```
+## Component with a dependency
+```
+providers:    [ {provide: UserService, useValue: userServiceStub } ]
+```
+**create service double**
+```
+let userServiceStub: Partial<UserService>;
+
+userServiceStub = {
+  isLoggedIn: true,
+  user: { name: 'Test User'}
+};
+```
+**Get injected services**
+2 options:
+```
+// UserService actually injected into the component
+userService = fixture.debugElement.injector.get(UserService);
+
+// UserService from the root injector
+userService = TestBed.get(UserService);
+```
+> Do not reference the userServiceStub object that's provided to the testing module in the body of your test. It does not work! The userService instance injected into the component is a completely different object, a clone of the provided userServiceStub. ❓ 
+
+## Component with async service
+### testing with spy
+**synchronous** observable:
+```
+// Create a fake TwainService object with a `getQuote()` spy
+const twainService = jasmine.createSpyObj('TwainService', ['getQuote']);
+// Make the spy return a synchronous Observable with the test data
+getQuoteSpy = twainService.getQuote.and.returnValue( of(testQuote) );
+...
+it('...', () => {
+  expect(getQuoteSpy.calls.any()).toBe(true, 'getQuote called');
+```
+### testing with fakeAsync()
+> when component method calls setTimeout() test must wait at least one full turn of the JavaScript engine before the value becomes available
+```
+it('....', fakeAsync(() => {
+  // tell spy to return an error observable
+  getQuoteSpy.and.returnValue(throwError('...'));
+ 
+  fixture.detectChanges(); // onInit()
+  // sync spy errors immediately after init
+ 
+  tick(); // flush the component's setTimeout()
+ 
+  fixture.detectChanges(); // update errorMessage within setTimeout()
+ 
+  expect(errorMessage()).toMatch(/test failure/, 'should display error');
+  expect(quoteEl.textContent).toBe('...', 'should show placeholder');
+}));
+
+### **Async** observables
+**asyncData** and **asyncError** are [Async observable helpers](https://angular.io/guide/testing#async-observable-helpers)
+```
+// Simulate delayed observable values with the `asyncData()` helper
+getQuoteSpy.and.returnValue(asyncData(testQuote));
+...
+it('should show quote after getQuote (fakeAsync)', fakeAsync(() => {
+  fixture.detectChanges(); // ngOnInit()
+  expect(quoteEl.textContent).toBe('...', 'should show placeholder');
+
+  tick(); // flush the observable to get the quote
+  fixture.detectChanges(); // update view
+
+  expect(quoteEl.textContent).toBe(testQuote, 'should show quote');
+  expect(errorMessage()).toBeNull('should not show error');
+}));
+```
+### Async test with async()
+TODO
+
