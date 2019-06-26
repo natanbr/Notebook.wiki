@@ -4,11 +4,11 @@
 
 ## ngrx
 * ⭐️ [learnrxjs](https://www.learnrxjs.io/operators/) 📖
-* [State Management Patterns and Best Practices](https://www.youtube.com/watch?v=vX2vG0o-rpM&t=1s):cinema:
 * Angular Modules [Avoiding common confusions with modules in Angular](https://blog.angularindepth.com/avoiding-common-confusions-with-modules-in-angular-ada070e6891f)
 * [optimizing the performance of your angular application](https://netbasal.com/optimizing-the-performance-of-your-angular-application-f222f1c16354)
 * [app example](https://github.com/ngrx/example-app/tree/428a4b4c28956cfc81ed60703116c388b72c079b/src/app)
 * *store*
+  * [State Management Patterns and Best Practices](https://www.youtube.com/watch?v=vX2vG0o-rpM&t=1s):cinema:
   * [github @ngrx/store](https://gist.github.com/btroncone/a6e4347326749f938510)
   * [Angular ngrx guide](https://malcoded.com/posts/angular-ngrx-guide)
   * [Presentational and Container Components](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d00) creator of redux
