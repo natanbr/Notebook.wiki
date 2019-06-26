@@ -217,5 +217,24 @@ it('should show quote after getQuote (fakeAsync)', fakeAsync(() => {
 }));
 ```
 ### Async test with async()
-TODO
+> XHR calls within a test are rare so you can generally stick with fakeAsync(). But if you ever do need to call XHR, you'll want to know about async().
+> When using an intervalTimer() such as setInterval() in async(), remember to cancel the timer with clearInterval() after the test, otherwise the async() never ends.
+> Instead of calling tick(), it calls fixture.whenStable().
 
+### Jasmine done()
+> You can't call done() in async() or fakeAsync() 
+```
+it('should show last quote (quote done)', (done: DoneFn) => {
+  fixture.detectChanges();
+
+  component.quote.pipe( last() ).subscribe(() => {
+    fixture.detectChanges(); // update view with quote
+    expect(quoteEl.textContent).toBe(testQuote);
+    done();
+  });
+});
+```
+### Component marble tests
+> Start by installing the jasmine-marbles npm package
+`const q$ = cold('---x|', { x: testQuote });`
+[Testing RxJS Code with Marble Diagrams](https://github.com/ReactiveX/rxjs/blob/master/docs_app/content/guide/testing/marble-testing.md)
